@@ -1,13 +1,13 @@
 {
   "author_id": "ujrfUKIAAAAJ",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "articles": [
     {
       "citation_id": "ujrfUKIAAAAJ:DkZNVXde3BIC",
       "title": "Community benchmarking of generative models for privacy-preserving synthetic bulk RNA-seq data generation",
       "year": 2026,
       "authors": "H Öztürk, T Afonja, J Jälkö, R Binkyte, P Rodriguez-Mier, S Lobentanzer, ...",
-      "venue": "Genome Biology, 2026",
+      "venue": "Genome biology, 2026",
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ADkZNVXde3BIC"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "citation_id": "ujrfUKIAAAAJ:kzcSZmkxUKAC",
-      "title": "FIGS: Evaluating Multi-Turn Sycophancy Without Penalizing Empathy",
+      "title": "FIGS: Evaluating multi-turn sycophancy without penalizing empathy",
       "year": 2026,
       "authors": "S Pulipaka, R Binkyte, I Sheth, S Abdelnabi",
       "venue": "arXiv preprint arXiv:2609.39863, 2026",
@@ -81,6 +81,14 @@
       "authors": "R Binkyte, I Sheth, Z Jin, M Havaei, B Schölkopf, M Fritz",
       "venue": "Forty-third International Conference on Machine Learning Position Paper Track, 2026",
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3AmUJArPsKIAAC"
+    },
+    {
+      "citation_id": "ujrfUKIAAAAJ:rmuvC79q63oC",
+      "title": "Dissecting Causal Biases",
+      "year": 2026,
+      "authors": "R Binkytė, S Zhioua, Y Turki",
+      "venue": "Journal of Logical and Algebraic Methods in Programming, 10.1016/j.jlamp …, 2026",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ArmuvC79q63oC"
     },
     {
       "citation_id": "ujrfUKIAAAAJ:1yWc8FF-_SYC",
@@ -179,14 +187,6 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3Abz8QjSJIRt4C"
     },
     {
-      "citation_id": "ujrfUKIAAAAJ:rmuvC79q63oC",
-      "title": "Dissecting Causal Biases",
-      "year": 2023,
-      "authors": "R Binkytė, S Zhioua, Y Turki",
-      "venue": "arXiv preprint arXiv:2310.13364, 2023",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ArmuvC79q63oC"
-    },
-    {
       "citation_id": "ujrfUKIAAAAJ:mlAyqtXpCwEC",
       "title": "Gender and sex bias in COVID-19 epidemiological data through the lens of causality",
       "year": 2023,
@@ -195,12 +195,12 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3AmlAyqtXpCwEC"
     },
     {
-      "citation_id": "ujrfUKIAAAAJ:Ehil0879vHcC",
-      "title": "Dissecting Causal Biases",
+      "citation_id": "ujrfUKIAAAAJ:pS0ncopqnHgC",
+      "title": "Dissecting causal biases",
       "year": 2023,
-      "authors": "R Binkyte, S Zhioua, Y Turki",
-      "venue": "Available at SSRN 5290733, 2023",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3AEhil0879vHcC"
+      "authors": "R Binkyte, S Zhioua",
+      "venue": "Google Scholar record",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ApS0ncopqnHgC"
     },
     {
       "citation_id": "ujrfUKIAAAAJ:86PQX7AUzd4C",
@@ -228,7 +228,7 @@
     },
     {
       "citation_id": "ujrfUKIAAAAJ:KNjnJ3z-R6IC",
-      "title": "On the Need and Applicability of Causality for Fairness: A Unified Framework for AI Auditing and Legal Analysis",
+      "title": "The Causal Case Against Algorithmic Discrimination: A Framework for Fairness Auditing in Law",
       "year": 2022,
       "authors": "R Binkyte, L Grozdanovski, S Zhioua",
       "venue": "arXiv preprint arXiv:2207.04053, 2022",
