@@ -1,7 +1,15 @@
 {
   "author_id": "ujrfUKIAAAAJ",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "articles": [
+    {
+      "citation_id": "ujrfUKIAAAAJ:rTD5ala9j4wC",
+      "title": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
+      "year": 2026,
+      "authors": "R Binkyte, I Sheth, T Bäumel, S Ostermann, S Abdelnabi, M Fritz",
+      "venue": "arXiv preprint arXiv:2612.09097, 2026",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ArTD5ala9j4wC"
+    },
     {
       "citation_id": "ujrfUKIAAAAJ:DkZNVXde3BIC",
       "title": "Community benchmarking of generative models for privacy-preserving synthetic bulk RNA-seq data generation",
@@ -15,7 +23,7 @@
       "title": "Rewarded for not getting caught: Why alignment training selects for conditional compliance and cannot instill norms",
       "year": 2026,
       "authors": "K Baum, R Binkytė, G Großmann, F Jahn, A Mannino",
-      "venue": "arXiv preprint arXiv:2611.02162, 2026",
+      "venue": "IASEAI’27 Conference, 2026",
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ASGW5VrABaM0C"
     },
     {
@@ -87,7 +95,7 @@
       "title": "Dissecting Causal Biases",
       "year": 2026,
       "authors": "R Binkytė, S Zhioua, Y Turki",
-      "venue": "Journal of Logical and Algebraic Methods in Programming, 10.1016/j.jlamp …, 2026",
+      "venue": "Journal of Logical and Algebraic Methods in Programming, 2026",
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ujrfUKIAAAAJ&citation_for_view=ujrfUKIAAAAJ%3ArmuvC79q63oC"
     },
     {
